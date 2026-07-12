@@ -19,20 +19,6 @@ Tools include Figma, Photoshop, Illustrator, Premiere, After Effects, and workin
 </p>
 
 <p>
-🔗 UX/UI Portfolio:<br>
-<a href="https://danielescheibler.github.io/portfolio/" target="_blank">
-danielescheibler.github.io/portfolio
-</a>
-</p>
-
-<p>
-🎨 Graphic Design & Creative Portfolio:<br>
-<a href="https://scheiblerdani.wixsite.com/portfoliodesigner" target="_blank">
-Creative Portfolio
-</a>
-</p>
-
-<p>
 🇧🇷 Portuguese • Native<br>
 🇺🇸 English • Advanced
 </p>
