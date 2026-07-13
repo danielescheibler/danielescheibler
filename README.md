@@ -1,21 +1,21 @@
 <h1>👩🏻‍💻 Daniele Scheibler</h1>
 
-<h3>Product Designer • UX/UI Designer • UX Research</h3>
+<h3>UX/UI Designer • Front-end Developer • Digital Product Design</h3>
 
 <p>
-Product Designer with a background in Graphic Design and experience creating digital experiences, interfaces, and visual solutions. I work with user-centered approaches, combining research, design principles, and business needs to create intuitive and functional products.
+UX/UI Designer with a background in Graphic Design and experience creating digital interfaces, visual solutions, and user-centered experiences. I combine design principles, usability, and technology to create intuitive, accessible, and functional digital products.
 </p>
 
 <p>
-Currently pursuing a degree in Systems Analysis and Development, expanding my knowledge in technology, front-end development, and data-driven decision making. I am also developing my expertise through Google UX Design and Google Data Analytics certifications.
+Currently pursuing a degree in Systems Analysis and Development, expanding my knowledge in front-end development, software development, and modern web technologies. I develop practical projects using React, TypeScript, and other tools to build responsive and user-focused applications.
 </p>
 
 <p>
-Interested in Product Design, UX Research, Design Systems, and digital products that solve real problems through accessible and meaningful experiences.
+Interested in UX/UI Design, Design Systems, Front-end Development, and digital products that solve real problems through meaningful user experiences.
 </p>
 
 <p>
-Skills and tools include Figma, Design Systems, User Research, Photoshop, Illustrator, Premiere, After Effects, and knowledge of HTML, CSS, JavaScript, React, and TypeScript.
+Skills and tools include Figma, Design Systems, User Interface Design, User Experience, Photoshop, Illustrator, Premiere, After Effects, HTML, CSS, JavaScript, React, and TypeScript.
 </p>
 
 <p>
