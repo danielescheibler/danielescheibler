@@ -1,6 +1,6 @@
 <h1>👩🏻‍💻 Daniele Scheibler</h1>
 
-<h3>UX/UI Designer • Front-end Developer • Digital Product Design</h3>
+<h3>Graphic Designer • UX/UI Designer • Front-end Developer </h3>
 
 <p>
 UX/UI Designer with a background in Graphic Design and experience creating digital interfaces, visual solutions, and user-centered experiences. I combine design principles, usability, and technology to create intuitive, accessible, and functional digital products.
